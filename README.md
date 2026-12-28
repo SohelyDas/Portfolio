@@ -1,39 +1,103 @@
-# Sohely Das — portfolio
+# Sohely Das | Developer Portfolio
 
-An original interactive React + Vite portfolio. The resume is included at public/resume.pdf.
+A responsive and interactive personal portfolio showcasing my projects,
+technical skills, education, leadership experience, and journey as a
+Computer Science undergraduate.
 
-## Windows setup
-
-1. Install Node.js (20.19+ or 22+ recommended).
-2. Extract this ZIP to Downloads. Open the **portfolio** folder in VS Code (the folder containing package.json).
-3. Open Terminal > New Terminal and run:
-   ```cmd
-   npm install
-   npm run dev
-   ```
-4. Open the Local URL printed by Vite, usually http://localhost:5173.
-5. To stop the development server, press Ctrl+C and answer Y if prompted.
-
-If you have an existing incomplete portfolio folder, rename it as a backup before extracting this one. Do not copy old node_modules into the new folder.
-
-## Production build
-
-```cmd
-npm run build
-npm run preview
-```
-
-Deploy on a static host such as Vercel: build command npm run build; output directory dist. No API keys or database required.
-
-## Customization
-
-- src/App.jsx: project information, links, skills and community roles.
-- src/style.css: both themes and responsive design.
-- public/resume.pdf: replace with your latest resume.
-- Project graphic panels are illustrative concepts, not actual app screenshots. Replace with verified screenshots if desired.
-- PulseWatch is labeled in development. Confirm its repository URL before public deployment.
-- Theme is stored locally. Terminal is a command-based portfolio explorer, not a shell.
+Built with React and Vite, the website focuses on clean design,
+smooth animations, accessibility, and an engaging user experience.
 
 ## Features
 
-Light/dark toggle, animated hero typography, interactive workspace, selectable project gallery and modal, categorized skills, terminal, expandable leadership entries, draggable hobby notes, resume download and social links.
+- Responsive design across desktop, tablet, and mobile devices
+- Interactive project gallery with detailed project descriptions
+- Light and dark themes with persistent preferences
+- Animated typography and interactive workspace
+- Interactive developer terminal
+- Categorized technical skills
+- Education and leadership showcase
+- Resume preview and download functionality
+- Integrated social and professional links
+
+## Tech Stack
+
+- **Frontend:** React.js, HTML5, CSS3, JavaScript
+- **Build Tool:** Vite
+- **Animations:** GSAP, Motion
+- **Icons:** Lucide React
+- **Browser Storage:** LocalStorage
+- **Version Control:** Git & GitHub
+
+## Featured Projects
+
+| Project | Description | Technologies |
+|---|---|---|
+| Pothole Detection System | AI-powered road damage detection and severity classification | Python, YOLOv8, OpenCV, Streamlit |
+| PulseWatch | Website uptime monitoring and database integration | Node.js, Express.js, PostgreSQL |
+| StudyFlow | Responsive browser-based study planner | HTML, CSS, JavaScript, LocalStorage |
+
+## Getting Started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/SohelyDas/Portfolio.git
+cd Portfolio
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Create a production build:
+
+```bash
+npm run build
+```
+
+## Project Structure
+
+```text
+Portfolio/
+├── public/
+│   └── resume.pdf
+├── src/
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── style.css
+├── index.html
+├── package.json
+├── package-lock.json
+├── vite.config.js
+└── README.md
+```
+
+## About Me
+
+I am a third-year B.Tech Computer Science and Engineering undergraduate
+at Government College of Engineering and Ceramic Technology, Kolkata.
+
+My interests include software engineering, full-stack development,
+data structures and algorithms, and applied computer vision.
+
+I enjoy building practical solutions, exploring new technologies,
+and contributing to developer communities.
+
+## Connect With Me
+
+- [GitHub](https://github.com/SohelyDas)
+- [LinkedIn](https://www.linkedin.com/in/sohely-das-27977332/)
+- [LeetCode](https://leetcode.com/u/Sohely_Das/)
+- [Email](mailto:sohelydas1996@gmail.com)
+
+---
+
+Designed and developed by **Sohely Das**.
