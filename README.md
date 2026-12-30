@@ -7,6 +7,8 @@ Computer Science undergraduate.
 Built with React and Vite, the website focuses on clean design,
 smooth animations, accessibility, and an engaging user experience.
 
+[![Live Portfolio](https://img.shields.io/badge/Live-Portfolio-355926?style=for-the-badge&logo=github)](https://sohelydas.github.io/Portfolio/)
+
 ## Features
 
 - Responsive design across desktop, tablet, and mobile devices
